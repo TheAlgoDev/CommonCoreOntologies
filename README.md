@@ -1,3 +1,21 @@
+## Common Core Ontologies · Independent study guide
+
+[Open Common Core Ontologies merged in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#cco-merged) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/cco/) · [Publisher resource](https://github.com/CommonCoreOntology/CommonCoreOntologies)
+
+A mid-level suite extending BFO. Use its release repository to investigate shared categories across domains.
+
+```mermaid
+flowchart LR
+    A["Technician"] -->|"performs"| B["Inspection"]
+    B -->|"documented by"| C["Report"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [CommonCoreOntology/CommonCoreOntologies](https://github.com/CommonCoreOntology/CommonCoreOntologies) at [`be687aea4b`](https://github.com/CommonCoreOntology/CommonCoreOntologies/commit/be687aea4bde17d61ed9c1b2390ca2a934a5825b). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 ## CCO 3.0 — Community Review of Proposed Revisions
 
 We are preparing for the December 31, 2026 release of the Common Core Ontologies (CCO) 3.0 and invite members of the ontology community to review the proposed revisions.
