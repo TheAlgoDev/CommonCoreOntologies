@@ -1,6 +1,6 @@
 ## Common Core Ontologies · Independent study guide
 
-[Explore Common Core Ontologies in WebVOWL](https://webvowl.thompsonaxiomata.com/#cco-merged) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/cco/) · [Publisher resource](https://github.com/CommonCoreOntology/CommonCoreOntologies)
+[Explore Common Core Ontologies in WebVOWL](https://webvowl.thompsonaxiomata.com/#cco-merged) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/cco/) · [Publisher resource](https://github.com/CommonCoreOntology/CommonCoreOntologies) · [Official documentation](https://commoncoreontology.github.io/cco-webpage/)
 
 v2.2 · 2026-08-14 · Common Core Ontology project. Merged CCO distribution from the stable release. [Publisher download](https://github.com/CommonCoreOntology/CommonCoreOntologies/releases/download/v2.2/CommonCoreOntologiesMerged-2.2.ttl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
