@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-**Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer by Thompson Axiomata. Its plant profiles are modeled as CCO information content entities.
+**Used in [RootViewer](https://rootviewer.com/)**, a 3D plant growth viewer. RootViewer is a Thompson Axiomata project, owned by Brent Thompson. Its plant profiles are modeled as CCO information content entities.
 
 This personal fork follows [CommonCoreOntology/CommonCoreOntologies](https://github.com/CommonCoreOntology/CommonCoreOntologies) at [`be687aea4b`](https://github.com/CommonCoreOntology/CommonCoreOntologies/commit/be687aea4bde17d61ed9c1b2390ca2a934a5825b). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
